@@ -6,10 +6,10 @@ By the end of 2022, there will be:
 1. Formal participation and an active GBIF node in every ‘EU+’ member state (EU27 + Iceland, Norway, Switzerland – and the UK!).
 2. A role for GBIF embedded in EU environmental reporting and research strategies.
 3. At least one participating country in each of: 
-* 1. South-East Europe (non-EU states in former Yugoslavia, plus Albania) 
-* 1. Eastern Europe (Belarus, Ukraine, Moldova) 
-* 1. Southern Caucasus (Armenia, Azerbaijan, Georgia) 
-* 1. Central Asia (Uzbekistan, Kazakhstan, Tajikistan, Turkmenistan, Kyrgyzstan) 
+* South-East Europe (non-EU states in former Yugoslavia, plus Albania) 
+* Eastern Europe (Belarus, Ukraine, Moldova) 
+* Southern Caucasus (Armenia, Azerbaijan, Georgia) 
+* Central Asia (Uzbekistan, Kazakhstan, Tajikistan, Turkmenistan, Kyrgyzstan) 
 4. Formal participation from the Russian Federation and Turkey at least as Associate Participants.
 5. Data published from at least one institution in all European and Central Asian countries.
 6. A measurable reduction of data gaps in biodiversity in Eastern Europe and Central Asia (specific targets to be defined).
