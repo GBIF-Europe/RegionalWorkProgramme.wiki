@@ -38,23 +38,23 @@ Each of the following will have a ‘storyline’, milestones, actions, key stak
 
 ### Participation in additional regions 
 
-3a. South-East Europe. At least one among the following will be a GBIF participant with an active node: Albania, Bosnia and Herzegovina, Kosovo, Montenegro, Northern Macedonia, and Serbia.
-3b. Eastern Europe. At least one among the following will be a GBIF participant with an active node: Belarus, Moldova, and Ukraine.
-3c. Southern Caucasus. At least one among the following will be a GBIF participant with an active node: Armenia, Azerbaijan, and Georgia.
-3d. Central Asia. At least one among the following will be a GBIF participant with an active node: Uzbekistan, Kazakhstan, Tajikistan, Turkmenistan, and Kyrgyzstan.
+ 3a. South-East Europe. At least one among the following will be a GBIF participant with an active node: Albania, Bosnia and Herzegovina, Kosovo, Montenegro, Northern Macedonia, and Serbia.
+ 3b. Eastern Europe. At least one among the following will be a GBIF participant with an active node: Belarus, Moldova, and Ukraine.
+ 3c. Southern Caucasus. At least one among the following will be a GBIF participant with an active node: Armenia, Azerbaijan, and Georgia.
+ 3d. Central Asia. At least one among the following will be a GBIF participant with an active node: Uzbekistan, Kazakhstan, Tajikistan, Turkmenistan, and Kyrgyzstan.
 
 ### Russia and Turkey 
 
-4a. The Russian Federation will be participating at least as an associate participant, with an active national node.
-4b. Turkey will be participating at least as an associate participant, with an active national node. 
+ 4a. The Russian Federation will be participating at least as an associate participant, with an active national node.
+ 4b. Turkey will be participating at least as an associate participant, with an active national node. 
 
 ### Comprehensive data publishing network 
 
-5a. Every country in Europe and Central Asia will have at least one registered data publisher and a least one published dataset. 
-5b. All non-participant countries in the region will have been involved in at least one funded project focussed on GBIF data mobilization and use.
+ 5a. Every country in Europe and Central Asia will have at least one registered data publisher and a least one published dataset. 
+ 5b. All non-participant countries in the region will have been involved in at least one funded project focussed on GBIF data mobilization and use.
 
 ### Reduction of data gaps in Eastern Europe and Central Asia 
 
-6a. Baseline metrics will be established to monitor data gaps in these regions and progress in filling them. 
-6b. Gap-filling targets and strategies will be built into project calls and node work plans in these regions.
+ 6a. Baseline metrics will be established to monitor data gaps in these regions and progress in filling them. 
+ 6b. Gap-filling targets and strategies will be built into project calls and node work plans in these regions.
 
