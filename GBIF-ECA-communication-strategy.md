@@ -4,9 +4,9 @@ The GBIF region Europe and Central Asia (ECA) communication strategy aims to des
 * and outreach outside the ECA network
 
 # Internal communication between ECA nodes
-* [Mailing list](mailto:nodes_europe_centralasia@cemail.gbif.org)
-* [GBIF Discourse Forum](https://discourse.gbif.org/t/2020-european-nodes-meeting/1617)
+* [ECA nodes mailing list](mailto:nodes_europe_centralasia@cemail.gbif.org)
 * [GitHub](https://github.com/GBIF-Europe/)
+* [GBIF Discourse Forum](https://discourse.gbif.org/t/2020-european-nodes-meeting/1617)
 
 # Communication with the wider ECA network (including observers, data publishers, and users)
 * [GitHub](https://github.com/GBIF-Europe/)
@@ -15,5 +15,5 @@ The GBIF region Europe and Central Asia (ECA) communication strategy aims to des
 * [ECA data publishing helpdesk](https://groups.google.com/forum/#!forum/gbif-europe-central-asia-helpdesk) | [mailing list](mailto:gbif-europe-central-asia-helpdesk@googlegroups.com)
 * [GBIF hosted cloud IPT](http://cloud.gbif.org/eca)
 
-# Outreach communication
+# Outreach communication (external)
 * [On GBIF.org](https://www.gbif.org/the-gbif-network/europe)
