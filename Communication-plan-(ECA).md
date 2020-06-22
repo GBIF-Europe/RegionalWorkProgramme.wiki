@@ -1,7 +1,8 @@
-The GBIF region Europe and Central Asia (ECA) communication strategy aims to describe how:
+The GBIF region Europe and Central Asia (ECA) communication strategy/plan aims to describe how:
+
 * the ECA nodes communicate with each other,
-* how we communicate with stakeholders (data publishers and users)
-* and outreach outside the ECA network
+* how we communicate with stakeholders (data publishers and users) in Europe and Central Asia
+* and outreach outside the ECA network (e.g. to mobilize new member countries)
 
 # Internal communication between ECA nodes
 * [ECA nodes mailing list](mailto:nodes_europe_centralasia@cemail.gbif.org)
@@ -17,3 +18,4 @@ The GBIF region Europe and Central Asia (ECA) communication strategy aims to des
 
 # Outreach communication (external)
 * [On GBIF.org](https://www.gbif.org/the-gbif-network/europe)
+* [See the ECA outreach strategy for details](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Outreach-strategy)
