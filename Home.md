@@ -1,6 +1,8 @@
-# Regional strategies for GBIF Europe and Central Asia nodes
+# Regional strategies for GBIF Europe and Central Asia
 
-## See the proposed ECA strategies for (NB! under development):
+[GBIF ECA](https://www.gbif.org/the-gbif-network/europe) is a regional network for the GBIF nodes from Europe and Central Asia.
+
+## See the proposed ECA strategies for:
 
  * [ECA outreach strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Outreach-strategy)
  * [ECA communication strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Communication-strategy)
