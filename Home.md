@@ -1,4 +1,4 @@
-# Welcome to the regional GBIF Europe and Central Asia nodes wiki!
+# Regional GBIF Europe and Central Asia nodes strategy wiki!
 
 ## See the proposed ECA strategies for (NB! under development):
 
