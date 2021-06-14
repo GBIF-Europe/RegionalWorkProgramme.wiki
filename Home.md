@@ -4,6 +4,7 @@
 
 ## See the proposed regional ECA strategies for:
 
- * [ECA engagement strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Outreach-strategy)
+ * [ECA engagement strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Outreach-strategy) --> Task group
+ * [ECA research infrastructure strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/ECA-European-RI) --> Task group
  * [ECA communication strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Communication-strategy)
  * [ECA data publishing strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Data-publishing)
