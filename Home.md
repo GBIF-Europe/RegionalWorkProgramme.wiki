@@ -10,4 +10,4 @@
  * [ECA data publishing strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Data-publishing)
 
 ## ECA work plan
- * ECA work plan
+ * [ECA work plan](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/ECA-work-plan)
