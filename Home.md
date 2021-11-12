@@ -8,3 +8,6 @@
  * [ECA research infrastructure strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/ECA-European-RI) --> Task group
  * [ECA communication strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Communication-strategy)
  * [ECA data publishing strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Data-publishing)
+
+## ECA work plan
+ * ECA work plan
