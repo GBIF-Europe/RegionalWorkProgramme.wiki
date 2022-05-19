@@ -1,4 +1,4 @@
-# Draft regional GBIF engagement strategy for Europe and Central Asia 2020-2022
+# Regional GBIF engagement strategy for Europe and Central Asia 2020-2022
 
 ## Headline goals:          
 By the end of 2022, there will be: 
