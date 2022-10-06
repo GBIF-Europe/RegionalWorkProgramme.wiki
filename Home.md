@@ -11,3 +11,6 @@
 
 ## ECA work plan
  * [ECA work plan](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/ECA-work-plan)
+
+## Global NOdes Strategy
+ * [Global NOdes Strategy 2022](https://drive.google.com/file/d/1WxvY0jCMDLBWmh__X5ZftcU27mEcPE63/view?usp=sharing)
