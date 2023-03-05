@@ -5,17 +5,19 @@ The GBIF region Europe and Central Asia (ECA) communication strategy/plan aims t
 * and outreach outside the ECA network (e.g. to mobilize new member countries)
 
 # Internal communication between ECA nodes
-* [ECA nodes mailing list](mailto:nodes_europe_centralasia@cemail.gbif.org)
+* [Annual ECA meetings](https://github.com/GBIF-Europe/Regional-ECA-meetings) (in person)
+* [Monthly online ECA meetings](https://github.com/GBIF-Europe/Regional-ECA-meetings/issues/4) (on Zoom)
+* ECA nodes mailing list ([nodes_europe_centralasia@cemail.gbif.org](mailto:nodes_europe_centralasia@cemail.gbif.org))
 * [GitHub](https://github.com/GBIF-Europe/)
 * [GBIF Discourse Forum](https://discourse.gbif.org/t/2020-european-nodes-meeting/1617)
 * _Proposed_ -- Slack group [gbif-eca@slack](https://join.slack.com/t/gbif-eca/shared_invite/zt-fnftxcgw-4EkRV0dQFNLcP6qppbXqPw)
 
 # Communication with the wider ECA network (including observers, data publishers, and users)
-* [GitHub](https://github.com/GBIF-Europe/)
-* [Google Forum](https://groups.google.com/d/msgid/gbif-europe-central-asia/5f504cee-89f9-4fa7-9e2e-d52ce371b952%40googlegroups.com?utm_medium=email&utm_source=footer) | [Corresponding mailing list](mailto:gbif-europe-central-asia@googlegroups.com)
-* [GBIF in Russian](https://groups.google.com/forum/#!forum/gbif-in-russian) | [corresponding mailing list](mailto:gbif-in-russian@googlegroups.com) | [FaceBook](https://www.facebook.com/groups/477172382940229/)
-* [ECA data publishing helpdesk](https://groups.google.com/forum/#!forum/gbif-europe-central-asia-helpdesk) | [mailing list](mailto:gbif-europe-central-asia-helpdesk@googlegroups.com)
-* [GBIF hosted cloud IPT](http://cloud.gbif.org/eca)
+* [GitHub](https://github.com/GBIF-Europe/) ([github.com/GBIF-Europe](https://github.com/GBIF-Europe/))
+* [Google Forum](https://groups.google.com/d/msgid/gbif-europe-central-asia/5f504cee-89f9-4fa7-9e2e-d52ce371b952%40googlegroups.com?utm_medium=email&utm_source=footer) | mailing list ([gbif-europe-central-asia@googlegroups.com](mailto:gbif-europe-central-asia@googlegroups.com))
+* [GBIF in Russian](https://groups.google.com/forum/#!forum/gbif-in-russian) | mailing list ([gbif-in-russian@googlegroups.com](mailto:gbif-in-russian@googlegroups.com)) | [FaceBook](https://www.facebook.com/groups/477172382940229/)
+* [ECA data publishing helpdesk](https://groups.google.com/forum/#!forum/gbif-europe-central-asia-helpdesk) | mailing list ([gbif-europe-central-asia-helpdesk@googlegroups.com](mailto:gbif-europe-central-asia-helpdesk@googlegroups.com))
+* GBIF hosted cloud IPT ([cloud.gbif.org/eca](http://cloud.gbif.org/eca))
 
 # Outreach communication (external)
 * [On GBIF.org](https://www.gbif.org/the-gbif-network/europe)
