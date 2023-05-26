@@ -6,7 +6,7 @@ The GBIF region Europe and Central Asia (ECA) communication strategy/plan aims t
 
 # Internal communication between ECA nodes
 * [Annual ECA meetings](https://github.com/GBIF-Europe/Regional-ECA-meetings) (in person)
-* [Monthly online ECA meetings](https://github.com/GBIF-Europe/Regional-ECA-meetings/issues/4) (on Zoom)
+* [Monthly online ECA meetings](https://github.com/GBIF-Europe/Regional-ECA-meetings/issues/4) (virtual via Zoom)
 * Mailing list for ECA node managers ([nodes_europe_centralasia@cemail.gbif.org](mailto:nodes_europe_centralasia@cemail.gbif.org))
 * Mailing list for ECA node staff ([nodes_IG_Europe_CentralAsia@cemail.gbif.org](mailto:nodes_IG_Europe_CentralAsia@cemail.gbif.org))
 * [GitHub](https://github.com/GBIF-Europe/) ([github.com/GBIF-Europe](https://github.com/GBIF-Europe/))
