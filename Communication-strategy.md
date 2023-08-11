@@ -13,6 +13,7 @@ The GBIF region Europe and Central Asia (ECA) communication strategy/plan aims t
 * [GitHub teams](https://github.com/orgs/GBIF-Europe/teams) ([github.com/GBIF-Europe/teams](https://github.com/orgs/GBIF-Europe/teams))
 * [GBIF Discourse Forum](https://discourse.gbif.org/t/2020-european-nodes-meeting/1617)
 * _Proposed_ -- Slack group [gbif-eca@slack](https://join.slack.com/t/gbif-eca/shared_invite/zt-fnftxcgw-4EkRV0dQFNLcP6qppbXqPw)
+* [GDrive folder for ECA nodes](https://drive.google.com/drive/folders/0AJ5ZkhO5ASobUk9PVA)
 
 # Communication with the wider ECA network (including observers, data publishers, and users)
 * [GitHub](https://github.com/GBIF-Europe/) ([github.com/GBIF-Europe](https://github.com/GBIF-Europe/))
