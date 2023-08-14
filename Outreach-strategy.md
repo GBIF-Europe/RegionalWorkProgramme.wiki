@@ -64,7 +64,7 @@ Each of the following will have a ‘storyline’, milestones, actions, key stak
 
 3d. Central Asia. At least one among the following will be a GBIF participant with an active node: Uzbekistan, Kazakhstan, Tajikistan, Turkmenistan, and Kyrgyzstan.
 
-### Russia and Turkey 
+### Russia and Türkiye 
 
 4a. The Russian Federation will be participating at least as an associate participant, with an active national node.
 
