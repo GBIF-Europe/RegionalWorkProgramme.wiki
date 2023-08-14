@@ -9,8 +9,8 @@
  * [ECA communication strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Communication-strategy)
  * [ECA data publishing strategy](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/Data-publishing)
 
-## ECA work plan
- * [ECA work plan](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/ECA-work-plan)
+## ECA work programme
+ * [ECA work programme](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/ECA-work-plan)
 
 ## Global Nodes Strategy
  * [Global Nodes Strategy 2022](https://drive.google.com/file/d/1WxvY0jCMDLBWmh__X5ZftcU27mEcPE63/view?usp=sharing)
