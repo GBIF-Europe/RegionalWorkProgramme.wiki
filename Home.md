@@ -12,6 +12,9 @@
 ## ECA work programme
  * [ECA work programme](https://github.com/GBIF-Europe/RegionalWorkProgramme/wiki/ECA-work-plan)
 
+## GBIF Nodes Implementation Plan
+ * [GBIF Nodes Implementation Plan 2023](https://docs.gbif-uat.org/nodes-implementation-2023/en/)
+
 ## Global Nodes Strategy
  * [Global Nodes Strategy 2023](https://assets.ctfassets.net/uo17ejk9rkwj/4gxrEVTm9KNDTt6JZMx7cK/41399d6717fdbb8d4902d64a1f2b19ce/Nodes_Strategy_2023_Word_w_logo.pdf)
  * [Global Nodes Strategy 2022](https://drive.google.com/file/d/1WxvY0jCMDLBWmh__X5ZftcU27mEcPE63/view?usp=sharing)
