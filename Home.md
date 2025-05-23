@@ -16,6 +16,7 @@
  * [GBIF Nodes Implementation Plan 2023](https://docs.gbif-uat.org/nodes-implementation-2023/en/)
 
 ## Global Nodes Strategy
+ * [Global Nodes Implementation Plan 2025](https://docs.gbif.org/nodes-implementation-2025/en/)
  * [Global Nodes Strategy 2023](https://assets.ctfassets.net/uo17ejk9rkwj/4gxrEVTm9KNDTt6JZMx7cK/41399d6717fdbb8d4902d64a1f2b19ce/Nodes_Strategy_2023_Word_w_logo.pdf)
  * [Global Nodes Strategy 2022](https://drive.google.com/file/d/1WxvY0jCMDLBWmh__X5ZftcU27mEcPE63/view?usp=sharing)
  * [Global Nodes Strategy 2020-2021](https://docs.google.com/document/d/1Y8suHYwBju6QvBRU2JhEyQ_Gog7PAw9gpl6yifV5MWA/edit)
